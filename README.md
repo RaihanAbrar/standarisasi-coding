@@ -1,6 +1,6 @@
 # Standarisasi Coding — Tugas Pengujian & Integrasi
 
-![CI](https://github.com/USERNAME/standarisasi-coding/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/RaihanAbrar/standarisasi-coding/actions/workflows/ci.yml/badge.svg)
 ![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
 
 ## 📋 Deskripsi
@@ -42,8 +42,8 @@ ANALISIS.md       → analisis kasus & roadmap (Latihan 3)
 
 ## 👤 Author
 
-- Nama: [Nama Anda]
-- NIM: [NIM Anda]
+- Nama: Raihan Abrar Hartama
+- NIM: E41250214
 
 ## 📝 Catatan
 
